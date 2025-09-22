@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TheSoLoTrader — Official Website</title>
+  <meta name="description" content="TheSoLoTrader — Binary, Forex & Crypto trading, YouTuber, Mentor. Live trades, analysis, and education." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--accent:#3B82F6}
+    .glass{background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02)); backdrop-filter: blur(6px);}    
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-gray-900 via-gray-800 to-black text-gray-100 antialiased">
+  <!-- Top bar -->
+  <header class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <img src="https://yt3.googleusercontent.com/2fbULiyJIV742Xih8Ik3KQo4nuhLwluTGplS3qNg3fJa_rJZiS5g9opsr0zScFFEqLlmZ3zBRWI=s160-c-k-c0x00ffffff-no-rj" alt="TheSoLoTrader Logo" class="w-12 h-12 rounded-full" />
+      <div>
+        <h1 class="text-2xl font-extrabold">TheSoLoTrader</h1>
+        <p class="text-sm text-gray-300">Binary, Forex & Crypto Trading • YouTuber • Mentor</p>
+      </div>
+    </div>
+    <nav class="hidden md:flex gap-6 text-sm">
+      <a href="#about" class="hover:text-blue-400">About</a>
+      <a href="#videos" class="hover:text-blue-400">Videos</a>
+      <a href="#contact" class="hover:text-blue-400">Contact</a>
+    </nav>
+    <div class="md:hidden">
+      <button id="menuBtn" class="px-3 py-2 rounded bg-gray-800/60">Menu</button>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6">
+    <!-- Hero -->
+    <section class="grid md:grid-cols-2 gap-8 items-center py-12">
+      <div>
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Learn Binary, Forex & Crypto Trading in Simple and Practical Ways</h2>
+        <p class="mt-4 text-gray-300">With TheSoLoTrader, get access to live trades, weekly market breakdowns, and simplified trading education. Perfect for beginners and intermediate traders.</p>
+
+        <div class="mt-6 flex gap-4">
+          <a href="#contact" class="px-5 py-3 bg-blue-500 text-white rounded-lg font-semibold shadow hover:scale-105 transform transition">Contact</a>
+          <a href="#videos" class="px-5 py-3 border border-gray-700 rounded-lg text-sm hover:border-blue-400">Latest YouTube Video</a>
+        </div>
+
+        <p class="mt-6 text-sm text-gray-400"><strong>Note:</strong> Trading involves risk. Past performance is not a guarantee of future results.</p>
+      </div>
+
+      <div class="rounded-xl overflow-hidden border border-gray-800 bg-black glass">
+        <div class="aspect-video w-full">
+          <iframe title="Latest Video" src="https://www.youtube.com/embed/0dZcSgIqplo" class="w-full h-full" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="p-4">
+          <h3 class="font-bold">Latest Market Breakdown</h3>
+          <p class="text-sm text-gray-400 mt-2">Watch TheSoLoTrader share real trade setups, risk management strategies, and live executions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-10">
+      <div class="bg-gray-900/30 p-6 rounded-2xl border border-gray-800">
+        <h3 class="text-2xl font-bold">About TheSoLoTrader</h3>
+        <p class="mt-3 text-gray-300">TheSoLoTrader focuses on Binary, Forex, and Crypto trading with simple and repeatable setups, practical education, and disciplined habits. His YouTube channel is dedicated to helping traders grow with knowledge and consistency.</p>
+      </div>
+    </section>
+
+    <!-- Latest Videos -->
+    <section id="videos" class="py-10">
+      <h3 class="text-2xl font-bold">Latest Videos</h3>
+      <p class="text-sm text-gray-400 mt-2">Check out the 3 most recent uploads from TheSoLoTrader.</p>
+
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="rounded-lg overflow-hidden border border-gray-800 bg-black">
+          <iframe class="w-full aspect-video" src="https://www.youtube.com/embed/0dZcSgIqplo" title="video1" frameborder="0" allowfullscreen></iframe>
+          <div class="p-3">
+            <h4 class="font-semibold">Video 1</h4>
+          </div>
+        </div>
+
+        <div class="rounded-lg overflow-hidden border border-gray-800 bg-black">
+          <iframe class="w-full aspect-video" src="https://www.youtube.com/embed/GTmtC2S1VEA" title="video2" frameborder="0" allowfullscreen></iframe>
+          <div class="p-3">
+            <h4 class="font-semibold">Video 2</h4>
+          </div>
+        </div>
+
+        <div class="rounded-lg overflow-hidden border border-gray-800 bg-black">
+          <iframe class="w-full aspect-video" src="https://www.youtube.com/embed/UGNonwZwAiM" title="video3" frameborder="0" allowfullscreen></iframe>
+          <div class="p-3">
+            <h4 class="font-semibold">Video 3</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-12">
+      <h3 class="text-2xl font-bold">Contact</h3>
+      <p class="text-sm text-gray-400 mt-2">Email: <a href="mailto:thesolotrader@example.com" class="underline">thesolotrader@example.com</a></p>
+      <form class="mt-6 grid sm:grid-cols-2 gap-4" onsubmit="handleForm(event)">
+        <input required name="name" placeholder="Your name" class="p-3 rounded bg-gray-900 border border-gray-800" />
+        <input required name="email" type="email" placeholder="Email" class="p-3 rounded bg-gray-900 border border-gray-800" />
+        <textarea name="message" placeholder="Short message" class="p-3 rounded bg-gray-900 border border-gray-800 sm:col-span-2"></textarea>
+        <button type="submit" class="sm:col-span-2 px-4 py-3 rounded bg-blue-500 text-white font-semibold">Send Request</button>
+      </form>
+      <div id="formMsg" class="mt-4 text-sm text-green-400"></div>
+    </section>
+
+    <!-- Social Join Buttons -->
+    <section class="py-10 text-center">
+      <h3 class="text-xl font-bold mb-4">Join TheSoLoTrader on</h3>
+      <div class="flex flex-wrap justify-center gap-6">
+        <a href="https://t.me/+xplkFX3yBsY4ZmJl" target="_blank" class="px-6 py-3 rounded-lg bg-blue-500 text-white font-semibold">Join Telegram</a>
+        <a href="https://www.youtube.com/@Unfiled_SOLo_Trader" target="_blank" class="px-6 py-3 rounded-lg bg-red-600 text-white font-semibold">Subscribe YouTube</a>
+        <a href="https://www.instagram.com/reel/DO0yA3RkgR1/?igsh=aWNrdDk0dGc0MWZ2" target="_blank" class="px-6 py-3 rounded-lg bg-pink-500 text-white font-semibold">Follow Instagram</a>
+      </div>
+    </section>
+
+    <footer class="py-8 text-center text-sm text-gray-500">© <span id="year"></span> TheSoLoTrader — Trading is risky. Not financial advice.</footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('menuBtn')?.addEventListener('click', () => {
+      alert('Use the links at top on larger screens.');
+    });
+
+    function handleForm(e){
+      e.preventDefault();
+      const f = e.target;
+      document.getElementById('formMsg').textContent = 'Thanks! Request received — we will contact you soon.';
+      f.reset();
+    }
+  </script>
+</body>
+</html>
